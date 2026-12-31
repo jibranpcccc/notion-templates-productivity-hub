@@ -4,10 +4,17 @@
     <title>Notion Systems &amp; Productivity Hub</title>
     <link>https://notion-templates-productivity-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:41:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:54:56 GMT</lastBuildDate>
     <atom:link href="https://notion-templates-productivity-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: TechCrunch Productivity SaaS Releases (Telegram)</title>
+      <link>https://t.me/techcrunch</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/notion-templates-productivity-hub/#notion-systems-productivity-hub-telegram-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:54:56 GMT</pubDate>
+      <description>Newly verified community added to Notion Systems &amp; Productivity Hub: Updates on enterprise collaboration platforms, AI copilot launches, and workplace software.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Tech Community Discord (Discord)</title>
       <link>https://discord.gg/tech</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/notion-templates-productivity-hub/#notion-systems-productivity-hub-discord-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/notion-templates-productivity-hub/#notion-systems-productivity-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:25:39 GMT</pubDate>
       <description>Newly verified community added to Notion Systems &amp; Productivity Hub: The premier community for Notion power users: Formula 2.0, relational databases, rollups, and dashboard design.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/notion-templates-productivity-hub/#notion-templates-productivity-hub-reddit-20261011-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:04:28 GMT</pubDate>
-      <description>Newly verified community added to Notion Systems &amp; Productivity Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
 </rss>
